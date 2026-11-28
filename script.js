@@ -57,3 +57,48 @@ if (leadForm) {
     init();
   }
 })();
+
+
+
+/* ===== МОБИЛЬНОЕ МЕНЮ ===== */
+(() => {
+  const menuButton = document.querySelector(".menu-toggle");
+  const menu = document.querySelector(".main-nav");
+
+  if (!menuButton || !menu) return;
+
+  const closeMenu = () => {
+    menu.classList.remove("is-open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Открыть меню");
+  };
+
+  const openMenu = () => {
+    menu.classList.add("is-open");
+    menuButton.setAttribute("aria-expanded", "true");
+    menuButton.setAttribute("aria-label", "Закрыть меню");
+  };
+
+  menuButton.addEventListener("click", () => {
+    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+    isOpen ? closeMenu() : openMenu();
+  });
+
+  menu.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("click", event => {
+    if (!menu.contains(event.target) && !menuButton.contains(event.target)) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 800) closeMenu();
+  });
+})();
