@@ -3504,3 +3504,20 @@ html {
     top: calc(100% + 8px) !important;
   }
 }
+
+/* CONTACT DECORATIVE STAR — SAME ON MOBILE AND DESKTOP */
+.contact-intro::before {
+  content: "✳︎" !important;
+  font-family: Arial, sans-serif !important;
+  font-variant-emoji: text !important;
+  color: rgba(255,255,255,.20) !important;
+  background: transparent !important;
+  -webkit-text-fill-color: rgba(255,255,255,.20);
+}
+
+@media (max-width: 800px) {
+  .contact-intro::before {
+    font-size: 150px !important;
+    background: transparent !important;
+  }
+}
