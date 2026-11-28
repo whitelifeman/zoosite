@@ -102,3 +102,17 @@ if (leadForm) {
     if (window.innerWidth > 800) closeMenu();
   });
 })();
+
+
+/* ===== ЭФФЕКТ ПРОЗРАЧНОЙ ШАПКИ ПРИ ПРОКРУТКЕ ===== */
+(() => {
+  const header = document.querySelector(".site-header");
+  if (!header) return;
+
+  const updateHeader = () => {
+    header.classList.toggle("is-scrolled", window.scrollY > 25);
+  };
+
+  updateHeader();
+  window.addEventListener("scroll", updateHeader, { passive: true });
+})();
