@@ -3313,3 +3313,194 @@ html {
     font-size: 9px !important;
   }
 }
+
+/* ===== STICKY GLASS HEADER ===== */
+.site-header {
+  position: sticky !important;
+  top: 0;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-left: max(4%, calc((100% - 1280px) / 2));
+  padding-right: max(4%, calc((100% - 1280px) / 2));
+  z-index: 2000;
+  background: rgba(247, 248, 245, .12);
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
+  transition:
+    background .3s ease,
+    backdrop-filter .3s ease,
+    box-shadow .3s ease,
+    border-color .3s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.site-header.is-scrolled {
+  background: rgba(247, 248, 245, .82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom-color: rgba(32, 39, 42, .07);
+  box-shadow: 0 8px 28px rgba(20, 50, 50, .07);
+}
+
+/* Меню всегда поверх содержимого */
+.site-header .main-nav {
+  z-index: 2001;
+}
+
+@media (max-width: 800px) {
+  .site-header {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .site-header.is-scrolled {
+    background: rgba(247, 248, 245, .88);
+  }
+}
+
+/* ===== DESKTOP HEADER: FIX OVERLAPPING ===== */
+@media (min-width: 801px) {
+  .site-header {
+    display: flex !important;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(14px, 2vw, 30px);
+    min-height: 82px;
+    height: auto;
+  }
+
+  .site-header .brand-logo {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    min-width: 180px;
+    white-space: nowrap;
+  }
+
+  .site-header .brand-logo-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .site-header .brand-logo-name {
+    display: block;
+    white-space: nowrap;
+    margin-top: 3px;
+  }
+
+  .site-header .main-nav {
+    display: flex !important;
+    flex: 1 1 auto;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(14px, 1.8vw, 28px);
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  .site-header .header-socials {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 8px;
+  }
+
+  .site-header .header-link {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .site-header .menu-toggle {
+    display: none !important;
+  }
+}
+
+/* ===== GLASS HEADER: READABLE SCROLL STATE ===== */
+.site-header.is-scrolled {
+  background: rgba(247, 248, 245, .97) !important;
+  backdrop-filter: blur(22px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(140%) !important;
+  border-bottom: 1px solid rgba(32, 39, 42, .09) !important;
+  box-shadow: 0 8px 28px rgba(20, 50, 50, .09) !important;
+}
+
+/* Чёткий текст навигации */
+.site-header.is-scrolled .main-nav a,
+.site-header.is-scrolled .header-link {
+  color: #20272a !important;
+}
+
+/* Выпадающее меню тоже с плотным фоном */
+.site-header .main-nav.is-open {
+  background: rgba(247, 248, 245, .99) !important;
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+
+/* ===== FINAL STICKY HEADER: NO CONTENT BLEED-THROUGH ===== */
+.site-header {
+  isolation: isolate;
+}
+
+.site-header.is-scrolled {
+  background: #f7f8f5 !important;
+  background-color: #f7f8f5 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: 0 5px 24px rgba(20, 40, 40, .12) !important;
+  border-bottom: 1px solid #e3e9e5 !important;
+  opacity: 1 !important;
+}
+
+.site-header.is-scrolled::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #f7f8f5;
+}
+
+.site-header.is-scrolled .brand-logo,
+.site-header.is-scrolled .main-nav,
+.site-header.is-scrolled .header-socials,
+.site-header.is-scrolled .header-link,
+.site-header.is-scrolled .menu-toggle {
+  position: relative;
+  z-index: 2;
+}
+
+.site-header.is-scrolled .main-nav a,
+.site-header.is-scrolled .header-link {
+  color: #20272a !important;
+}
+
+/* MOBILE — FIXED HEADER */
+@media (max-width: 800px) {
+  body {
+    padding-top: 82px !important;
+  }
+
+  .site-header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 82px !important;
+    margin: 0 !important;
+    padding: 0 4% !important;
+    background: #f7f8f5 !important;
+    z-index: 9999 !important;
+    box-shadow: 0 5px 20px rgba(20, 40, 40, .10) !important;
+  }
+
+  .site-header .main-nav {
+    top: calc(100% + 8px) !important;
+  }
+}
