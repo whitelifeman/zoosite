@@ -3521,3 +3521,148 @@ html {
     background: transparent !important;
   }
 }
+
+/* THREE PRICING CARDS */
+.pricing-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: stretch;
+  gap: 18px !important;
+}
+
+.pricing-grid .price-card {
+  height: 100%;
+  min-width: 0;
+}
+
+.pricing-grid .price-card-walk {
+  background: #fff;
+  color: #20272a;
+}
+
+.pricing-grid .price-card-walk .price-card-label {
+  color: #008f91;
+}
+
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .pricing-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* WALK CARD — MATCH EXISTING PRICING CARDS */
+.pricing-grid .price-card-walk {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 26px !important;
+  border-radius: 22px;
+  background: #fff;
+  color: #20272a;
+  box-shadow: 0 12px 40px rgba(20, 70, 65, .06);
+}
+
+.pricing-grid .price-card-walk .price-card-label {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #20272a;
+  margin-bottom: 12px;
+}
+
+.pricing-grid .price-card-walk .price-card-price {
+  font-size: clamp(38px, 4vw, 50px);
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -.07em;
+  margin: 4px 0 16px;
+  color: #20272a;
+}
+
+.pricing-grid .price-card-walk h3 {
+  font-size: 19px;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -.04em;
+  margin: 0 0 14px;
+}
+
+.pricing-grid .price-card-walk p {
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0 0 18px;
+}
+
+.pricing-grid .price-card-walk ul {
+  padding-left: 20px;
+  margin: 8px 0 22px;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.pricing-grid .price-card-walk .price-card-duration {
+  margin-top: auto;
+  margin-bottom: 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 800;
+}
+
+.pricing-grid .price-card-walk .button {
+  margin-top: 0;
+  align-self: flex-start;
+}
+
+
+/* UNIFIED THREE PRICING CARDS */
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
+}
+
+.pricing-grid .price-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.pricing-grid .price-card .price-note {
+  margin-top: auto;
+  padding-top: 24px;
+  margin-bottom: 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 800;
+}
+
+.pricing-grid .price-card ul {
+  margin-bottom: 0;
+}
+
+.pricing-grid .price-card .button {
+  margin-top: 0;
+  align-self: flex-start;
+}
+
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+}
