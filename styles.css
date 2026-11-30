@@ -3666,3 +3666,91 @@ html {
     grid-template-columns: 1fr;
   }
 }
+
+/* VIKTORIA — NATURAL UNIFORM PET GALLERY */
+
+.pet-gallery-window {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.pet-gallery-track {
+  display: flex !important;
+  width: max-content;
+  gap: 18px !important;
+  align-items: center;
+  animation: pet-gallery-run 55s linear infinite !important;
+  will-change: transform;
+}
+
+.pet-gallery-group {
+  display: flex !important;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 18px !important;
+}
+
+.pet-gallery-group img,
+.pet-gallery-group img:nth-child(even),
+.pet-gallery-group img:nth-child(odd) {
+  display: block;
+  flex: 0 0 250px !important;
+  width: 250px !important;
+  height: 250px !important;
+  min-height: 250px !important;
+  max-height: 250px !important;
+  aspect-ratio: 1 / 1;
+  object-fit: cover !important;
+  object-position: center center;
+  border-radius: 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  filter: none !important;
+  transition: transform .45s ease, box-shadow .45s ease;
+}
+
+.pet-gallery-group img:hover {
+  transform: scale(1.035);
+  box-shadow: 0 12px 30px rgba(20, 70, 65, .15);
+  z-index: 2;
+}
+
+.pet-gallery-window:hover .pet-gallery-track {
+  animation-play-state: paused !important;
+}
+
+@keyframes pet-gallery-run {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 760px) {
+  .pet-gallery-track,
+  .pet-gallery-group {
+    gap: 12px !important;
+  }
+
+  .pet-gallery-group img,
+  .pet-gallery-group img:nth-child(even),
+  .pet-gallery-group img:nth-child(odd) {
+    flex-basis: 190px !important;
+    width: 190px !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    border-radius: 16px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pet-gallery-track {
+    animation: none !important;
+  }
+}
+
