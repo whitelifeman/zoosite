@@ -2974,11 +2974,11 @@ html {
   letter-spacing: .15em;
 }
 
-.care-rules-copy p:nth-child(1)::before { content: "01 / ТЕРРИТОРИЯ"; }
-.care-rules-copy p:nth-child(2)::before { content: "02 / УХОД"; }
-.care-rules-copy p:nth-child(3)::before { content: "03 / ПРИВЫЧКИ"; }
-.care-rules-copy p:nth-child(4)::before { content: "04 / ВАЖНО"; }
-.care-rules-copy p:nth-child(5)::before { content: "05 / НЕСКОЛЬКО ПИТОМЦЕВ"; }
+.care-rules-copy p:nth-child(1)::before { content: "ТЕРРИТОРИЯ"; }
+.care-rules-copy p:nth-child(2)::before { content: "УХОД"; }
+.care-rules-copy p:nth-child(3)::before { content: "ПРИВЫЧКИ"; }
+.care-rules-copy p:nth-child(4)::before { content: "ВАЖНО"; }
+.care-rules-copy p:nth-child(5)::before { content: "НЕСКОЛЬКО ПИТОМЦЕВ"; }
 
 .care-rules-copy p:hover {
   transform: translateY(-4px);
@@ -3754,3 +3754,242 @@ html {
   }
 }
 
+
+/* CONTACT STEPS */
+.contact-steps {
+  display: grid;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.contact-step {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact-step-icon {
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #ffffffa8;
+  color: #087f80;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.contact-step > div {
+  display: grid;
+  gap: 4px;
+}
+
+.contact-step strong {
+  color: #123f40;
+  font-size: 14px;
+}
+
+.contact-step small {
+  color: #276566;
+  font-size: 12px;
+}
+
+.contact-response {
+  margin-top: 28px;
+  padding: 20px;
+  border-radius: 17px;
+  background: #d7f7f2;
+  color: #174f50;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+
+
+
+/* CONTACT — финальное выравнивание карточек */
+@media (min-width: 801px) {
+  .contact-grid {
+    align-items: center !important;
+  }
+
+  .contact-intro {
+    height: 640px !important;
+    min-height: 0 !important;
+    box-sizing: border-box;
+    padding: 28px !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .contact-intro h2 {
+    margin: 15px 0 12px !important;
+  }
+
+  .contact-intro > p {
+    line-height: 1.6;
+  }
+
+  .contact-steps {
+    gap: 14px;
+    margin: 22px 0 0;
+  }
+
+  .contact-response {
+    margin-top: auto;
+    padding: 14px 16px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 800px) {
+  .contact-intro {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+}
+
+/* Финальная подгонка контактного блока */
+@media (min-width: 801px) {
+  .contact-grid {
+    column-gap: 35px !important;
+  }
+
+  .contact-intro {
+    height: 600px !important;
+  }
+}
+
+/* Исправление наложения нижнего текста */
+@media (min-width: 801px) {
+  .contact-response {
+    margin-top: 22px !important;
+    flex-shrink: 0;
+  }
+
+  .contact-steps {
+    margin-bottom: 0 !important;
+  }
+}
+
+/* CONTACT — компактное размещение всех условий */
+@media (min-width: 801px) {
+  .contact-grid {
+    column-gap: 35px !important;
+  }
+
+  .contact-intro {
+    height: 640px !important;
+    padding: 26px !important;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .contact-intro h2 {
+    font-size: clamp(38px, 3.2vw, 50px) !important;
+    line-height: 1.02 !important;
+    margin: 14px 0 12px !important;
+    letter-spacing: -.065em;
+  }
+
+  .contact-intro > p {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 0;
+  }
+
+  .contact-steps {
+    gap: 12px !important;
+    margin: 19px 0 0 !important;
+  }
+
+  .contact-step {
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .contact-step-icon {
+    width: 38px !important;
+    height: 38px !important;
+    flex-basis: 38px !important;
+    border-radius: 12px !important;
+  }
+
+  .contact-step > div {
+    gap: 3px !important;
+  }
+
+  .contact-step strong {
+    font-size: 13px !important;
+  }
+
+  .contact-step small {
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+  }
+}
+
+/* CONTACT — финальный дизайн и одинаковая высота карточек */
+@media (min-width: 801px) {
+  .contact-grid {
+    align-items: stretch !important;
+    column-gap: 35px !important;
+  }
+
+  .contact-intro {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: stretch !important;
+    box-sizing: border-box !important;
+    padding: 32px !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .contact-intro h2 {
+    font-size: clamp(42px, 3.7vw, 52px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.065em !important;
+    margin: 18px 0 !important;
+  }
+
+  .contact-intro > p {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+  }
+
+  .contact-steps {
+    gap: 19px !important;
+    margin: 24px 0 0 !important;
+  }
+
+  .contact-step {
+    align-items: flex-start !important;
+    gap: 14px !important;
+  }
+
+  .contact-step-icon {
+    width: 42px !important;
+    height: 42px !important;
+    flex-basis: 42px !important;
+    font-size: 13px !important;
+  }
+
+  .contact-step strong {
+    font-size: 14px !important;
+  }
+
+  .contact-step small {
+    font-size: 12px !important;
+    line-height: 1.55 !important;
+  }
+
+  .lead-form {
+    height: auto !important;
+    align-self: stretch !important;
+    box-sizing: border-box !important;
+  }
+}

@@ -4,8 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#19c6c5">
-  <meta name="description" content="Зооняня Виктория в Санкт-Петербурге. Выгул, визиты домой и забота о питомцах.">
-  <title>Виктория — зооняня</title>
+
+  <title>Зооняня Виктория — уход за питомцами в Санкт-Петербурге</title>
+  <meta name="description" content="Зооняня Виктория в Санкт-Петербурге. Выгул собак, кормление и бережный уход за питомцами на территории хозяев.">
+
+  <link rel="canonical" href="https://zoo.futureintegra.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Зооняня Виктория">
+  <meta property="og:title" content="Зооняня Виктория 🐾">
+  <meta property="og:description" content="Бережный уход за питомцами, выгул собак и посещения на дому в Санкт-Петербурге.">
+  <meta property="og:url" content="https://zoo.futureintegra.com/">
+  <meta property="og:image" content="https://zoo.futureintegra.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_RU">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Зооняня Виктория 🐾">
+  <meta name="twitter:description" content="Бережный уход за питомцами в Санкт-Петербурге.">
+  <meta name="twitter:image" content="https://zoo.futureintegra.com/og-image.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -25,7 +47,7 @@
   </span>
   <span class="brand-logo-text">
     <strong>ЗООНЯНЯ</strong>
-    <span class="brand-logo-name">ВИКТОРИЯ <i>✳</i></span>
+    <span class="brand-logo-name">ВИКТОРИЯ <i>✳︎</i></span>
   </span>
 </a>
     <nav class="main-nav" aria-label="Основная навигация">
@@ -54,8 +76,10 @@
         </a>
       </div>
 
-      <a class="header-link" href="#contact">ЗАПИСАТЬСЯ ↗</a>
-    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <a class="header-link" href="#lead-form">ЗАПИСАТЬСЯ <span class="ui-arrow" aria-hidden="true">↗︎</span></a>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main id="top">
@@ -63,10 +87,10 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="eyebrow">УХОД ЗА ПИТОМЦАМИ · САНКТ-ПЕТЕРБУРГ</div>
-          <h1>Ваш питомец<br><span>в хороших лапах.</span></h1>
-          <p>Я помогаю владельцам домашних животных, когда нужно уехать, задержаться на работе или просто поручить заботу о любимце внимательному человеку. Выгул, кормление, уход и внимание к каждому питомцу — на вашей территории и по вашим рекомендациям.</p>
+          <h1>Ваш питомец<br><span>в хороших руках</span></h1>
+          <p>Я помогаю владельцам домашних животных, когда нужно уехать, задержаться на работе или просто поручить заботу о любимце внимательному человеку. Выгул, кормление, уход и внимание к каждому питомцу — на вашей территории с видео и фото отчетами.</p>
           <div class="hero-actions">
-            <a class="button button-primary hero-about-button" href="#intro">Обо мне ↗</a>
+            <a class="button button-primary hero-about-button" href="#intro">Обо мне <span class="ui-arrow" aria-hidden="true">↗︎</span></a>
             <a class="button button-dark" href="#services">Мои услуги</a>
           </div>
         </div>
@@ -106,7 +130,7 @@
 <section class="pet-showcase" aria-label="Фотографии домашних животных">
   <div class="pet-showcase-heading">
     <span class="eyebrow">НАШИ ЛЮБИМЫЕ ПИТОМЦЫ</span>
-    <h2>Сколько характеров —<br><span>столько любви.</span></h2>
+    <h2>Сколько характеров —<br><span>столько любви</span></h2>
   </div>
   <div class="pet-gallery-window">
     <div class="pet-gallery-track">
@@ -133,8 +157,8 @@
 
     <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>ЛЮБОВЬ К ХВОСТИКАМ ✳ ЗАБОТА С НЕЖНОСТЬЮ ✳ СЧАСТЬЕ НА ЧЕТЫРЁХ ЛАПАХ ✳ МНОГО ЛАП — ЕЩЁ БОЛЬШЕ ЛЮБВИ ✳</span>
-    <span aria-hidden="true">ЛЮБОВЬ К ХВОСТИКАМ ✳ ЗАБОТА С НЕЖНОСТЬЮ ✳ СЧАСТЬЕ НА ЧЕТЫРЁХ ЛАПАХ ✳ МНОГО ЛАП — ЕЩЁ БОЛЬШЕ ЛЮБВИ ✳</span>
+    <span>ЛЮБОВЬ К ХВОСТИКАМ  ЗАБОТА С НЕЖНОСТЬЮ  СЧАСТЬЕ НА ЧЕТЫРЁХ ЛАПАХ  МНОГО ЛАП — ЕЩЁ БОЛЬШЕ ЛЮБВИ — Л</span>
+    <span aria-hidden="true">ЮБОВЬ К ХВОСТИКАМ  ЗАБОТА С НЕЖНОСТЬЮ  СЧАСТЬЕ НА ЧЕТЫРЁХ ЛАПАХ  МНОГО ЛАП  ЕЩЁ БОЛЬШЕ ЛЮБВИ </span>
   </div>
 </div></div>
 
@@ -145,13 +169,12 @@
       <div class="eyebrow">ДАВАЙТЕ ПОЗНАКОМИМСЯ</div>
       <h2>Меня зовут<br><span>Виктория!</span></h2>
       <p class="intro-lead">
-        Я подрабатываю зооняней, учусь на ветеринара и уже очень давно
+        Я зооняня, учусь на ветеринара и уже очень давно
         занимаюсь волонтёрской деятельностью.
       </p>
       <p>
-        У меня есть высшее образование по специальности «Лечебное дело».
-        Сейчас я продолжаю обучение и получаю ветеринарные знания,
-        которые дополняют мой медицинский опыт.
+        У меня есть высшее образование по специальности «Лечебное дело»,
+        но я решила посвятить свою жизнь животным.
       </p>
       <p>
         Забота о животных для меня — это не просто выполнение списка
@@ -170,17 +193,17 @@
       <div class="intro-detail-card">
         <span>01</span>
         <h3>Медицинское образование</h3>
-        <p>Высшее образование по специальности «Лечебное дело».</p>
+        <p>Высшее образование по специальности «Лечебное дело»</p>
       </div>
       <div class="intro-detail-card">
         <span>02</span>
         <h3>Обучение на ветеринара</h3>
-        <p>Продолжаю учиться и расширять знания о здоровье и уходе за животными.</p>
+        <p>Продолжаю учиться и расширять знания</p>
       </div>
       <div class="intro-detail-card">
         <span>03</span>
         <h3>Волонтёрство</h3>
-        <p>Очень давно занимаюсь волонтёрской деятельностью и помогаю животным.</p>
+        <p>На моем счету множество спасенных животных, которых я вылечила и отдала в добрые руки</p>
       </div>
     </div>
   </div>
@@ -191,12 +214,8 @@
 <section class="services section-pad" id="services">
   <div class="container">
     <div class="eyebrow">ЧЕМ Я МОГУ ПОМОЧЬ</div>
-    <h2>Уход с учётом<br><span>потребностей питомца.</span></h2>
+    <h2>Варианты<br><span>услуг</span></h2>
     <p class="services-intro">
-      Какие же есть услуги? Я могу приехать к вам домой и помочь
-      с повседневным уходом, прогулками, кормлением и необходимыми
-      процедурами. Конкретный список задач мы заранее обсуждаем
-      с учётом состояния и привычек вашего питомца.
     </p>
 
     <div class="services-grid">
@@ -249,12 +268,7 @@
       </article>
     </div>
 
-    <div class="services-note">
-      <strong>Важно:</strong> перечень процедур и необходимый уход
-      обсуждаются заранее. Медицинские манипуляции выполняются
-      в рамках согласованных инструкций владельца и назначений
-      ветеринарного специалиста.
-    </div>
+
   </div>
 </section>
 
@@ -264,7 +278,7 @@
 <section class="pricing section-pad" id="prices">
   <div class="container">
     <div class="eyebrow">СТОИМОСТЬ УХОДА</div>
-    <h2>Индивидуально<br><span>для каждого хвостика.</span></h2>
+    <h2>Индивидуально<br><span>для каждого хвостика</span></h2>
 
     <p class="pricing-intro">
       Стоимость обсуждается лично и зависит от количества работы,
@@ -274,20 +288,24 @@
     </p>
 
     <p class="pricing-intro">
-      Ниже приведены примеры стоимости для района ЖК «Пулковский плюс»
-      и соседних жилых комплексов Санкт-Петербурга.
+      Ниже приведены примеры стоимости для: ЖК «Plus Пулковский», ЖК «Парадный ансамбль», ЖК «Пулковский меридиан»,
+      ЖК «Зеленый квартал».
+    <p> Для других районов цена обсуждается лично.
     </p>
 
     <div class="pricing-grid">
+      
+
       <article class="price-card">
         <div class="price-label">БАЗОВЫЙ УХОД</div>
         <div class="price-value">400 ₽</div>
-        <h3>Один визит к котику или собачке</h3>
+        <h3>Один визит к питомцу</h3>
         <p>
           Подходит питомцам, которым необходим стандартный повседневный
           уход, кормление и немного внимания.
         </p>
         <ul>
+          <h5>В стоимость входит:</h5>
           <li>Самостоятельное кормление питомца</li>
           <li>Смена воды</li>
           <li>Уборка лотка или смена пелёнок</li>
@@ -298,36 +316,61 @@
           Продолжительность одного визита — около 30 минут.
           Возможны 2–3 визита в день.
         </div>
-        <a class="button button-primary" href="#contact">Обсудить уход ↗</a>
+        <a class="button button-primary" href="#lead-form">Обсудить уход <span class="ui-arrow" aria-hidden="true">↗︎</span></a>
       </article>
+
+      <article class="price-card price-card-walk">
+  <div class="price-label">ПРОГУЛКИ</div>
+  <div class="price-value">500 ₽</div>
+  <h3>Выгул собак</h3>
+
+  <p>
+    Прогулки с учётом привычного режима, возраста,
+    активности и рекомендаций владельца.
+  </p>
+
+  <ul>
+    <h4>В стоимость входит:</h4>
+    <li>Прогулка 30 минут в комфортном темпе</li>
+    <li>Игры и активность на свежем воздухе</li>
+    <li>Контроль самочувствия и поведения</li>
+    <li>Фотоотчёт во время прогулки</li>
+  </ul>
+
+  <div class="price-note">
+    Продолжительность прогулки — 30 минут.
+  </div>
+
+  <a class="button button-primary" href="#lead-form">
+    Обсудить прогулку <span class="ui-arrow" aria-hidden="true">↗︎</span>
+  </a>
+</article>
 
       <article class="price-card price-card-featured">
         <div class="price-label">БОЛЕЕ ТЩАТЕЛЬНЫЙ УХОД</div>
-        <div class="price-value">1 000 ₽</div>
-        <h3>Один визит к котику или собачке</h3>
+        <div class="price-value">от 1 000 ₽</div>
+        <h3>Один визит к питомцу</h3>
         <p>
           Подходит питомцам, которым требуется больше времени,
           внимания и присутствия человека.
         </p>
         <ul>
-          <li>Более тщательный уход за питомцем</li>
-          <li>Выгул, если он необходим</li>
-          <li>Длительные игры и общение</li>
-          <li>Присутствие человека рядом</li>
-          <li>Особое внимание к чувствительным и контактным животным</li>
+          <h5>В стоимость может входить:</h5>
+          <li>Кормление из шприца, выпаивание</li>
+          <li>Дача лекарств, обработка ран, перевязки</li>
+          <li>Стрижка когтей, чистка ушей/зубов, вычесывание, купание, подмывание</li>
+          <li>Выгул 1 час</li>
+          <li>Длительные игры</li>
+          <li>Ласка и общение для тревожных и контактных</li>
         </ul>
         <div class="price-note">
-          Продолжительность одного визита — 1–2 часа в зависимости
+          Продолжительность одного визита от 1 до 2 часов в зависимости
           от задач. Возможны 2–3 визита в день.
         </div>
-        <a class="button button-dark" href="#contact">Обсудить уход ↗</a>
-      </article>
-    </div>
+        <a class="button button-dark" href="#lead-form">Обсудить уход <span class="ui-arrow" aria-hidden="true">↗︎</span></a>
+      </article></div>
 
     <div class="pricing-footnote">
-      Стоимость 400 ₽ и 1 000 ₽ указана как пример для ЖК
-      «Пулковский плюс» и соседних ЖК. Для других районов,
-      нескольких животных и нестандартных задач цена обсуждается лично.
     </div>
   </div>
 </section>
@@ -342,7 +385,7 @@
     </div>
     <div class="about-copy">
       <div class="eyebrow">ВАШЕ СПОКОЙСТВИЕ — МОЙ ПРИОРИТЕТ</div>
-      <h2>Вы спокойны.<br><span>Вы всегда на связи.</span></h2>
+      <h2>Вы спокойны<br><span>Мы всегда на связи</span></h2>
 
       <p>
         Я понимаю, как важно доверить своего любимца человеку,
@@ -368,7 +411,7 @@
       </p>
 
       <div class="about-promise">
-        <strong>Никаких догадок — вы видите, как проходит каждый визит.</strong>
+        <strong>Ваш хвостик будет доволен!</strong>
       </div>
     </div>
   </div>
@@ -381,11 +424,11 @@
   <div class="container care-rules-inner">
     <div>
       <div class="eyebrow">ВАЖНЫЕ УСЛОВИЯ</div>
-      <h2>Забота<br>в привычной<br><span>обстановке.</span></h2>
-      <p class="care-rules-lead">Чтобы питомец чувствовал себя спокойно, я придерживаюсь нескольких важных принципов ухода.</p>
+      <h2>Забота<br>в привычной<br><span>обстановке</span></h2>
+      <p class="care-rules-lead">Чтобы питомец чувствовал себя спокойно, важно оставлять его в домашних условиях, не подвергая стрессу от передержек и зоогостиниц.</p>
       <div class="care-rules-note">
-        <span>✳</span>
-        <strong>Комфорт питомца — прежде всего</strong>
+        <span>✳︎</span>
+        <strong>Комфорт питомца — превыше всего!</strong>
       </div>
     </div>
     <div class="care-rules-copy">
@@ -394,17 +437,15 @@
         в привычной для питомца домашней обстановке.
       </p>
       <p>
-        Для ухода используются ваши инвентарь, корм, медикаменты,
+        Для ухода используются ваш инвентарь, корм, медикаменты,
         средства гигиены и всё необходимое для конкретного животного.
       </p>
       <p>
-        Это позволяет сохранить привычный рацион, режим и условия,
-        к которым питомец уже привык.
+        Оставьте дома знакомые для питомца вещи, игрушки или любимые лакомства.
       </p>
       <p>
         <strong>Передержки нет.</strong> Я не забираю животных к себе
         домой и не предоставляю услуги проживания питомцев у меня.
-        Все визиты проходят на вашей территории.
       </p>
       <p>
         Если питомцев несколько, можно заранее обсудить уход за всеми
@@ -431,7 +472,7 @@
         </svg>
       </span>
               <span><strong>Telegram-канал</strong><small>Мой небольшой телеграм канал</small></span>
-              <span class="social-arrow">↗</span>
+              <span class="social-arrow"><span class="ui-arrow" aria-hidden="true">↗︎</span></span>
             </a>
             <a class="contact-social-link instagram-link"
                href="https://www.instagram.com/doctorviyur"
@@ -444,7 +485,7 @@
         </svg>
       </span>
               <span><strong>Instagram</strong><small>Я и моя жизнь</small></span>
-              <span class="social-arrow">↗</span>
+              <span class="social-arrow"><span class="ui-arrow" aria-hidden="true">↗︎</span></span>
             </a>
           </div>
         </div>
@@ -460,8 +501,8 @@
           </select>
           <label for="details">Детали</label>
           <textarea id="details" name="details" placeholder="Район, даты, особенности питомца"></textarea>
-          <button class="button button-dark submit-button" type="submit">Отправить заявку в Telegram ↗</button>
-          <p class="form-hint" id="form-hint">Нажмите кнопку — откроется Telegram с готовой заявкой для Виктории.</p>
+          <button class="button button-dark submit-button" type="submit">Отправить заявку в Telegram <span class="ui-arrow" aria-hidden="true">↗︎</span></button>
+          <p class="form-hint" id="form-hint">Нажмите кнопку — откроется Telegram с готовой заявкой для меня.</p>
         </form>
       </div>
     </section>
@@ -480,7 +521,7 @@
   </span>
   <span class="brand-logo-text">
     <strong>ЗООНЯНЯ</strong>
-    <span class="brand-logo-name">ВИКТОРИЯ <i>✳</i></span>
+    <span class="brand-logo-name">ВИКТОРИЯ <i>✳︎</i></span>
   </span>
 </a><span>Зооняня · Санкт-Петербург</span><span>С заботой о каждом хвостике © 2026</span></div>
   </footer>
