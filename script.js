@@ -42,7 +42,7 @@ if (leadForm) {
     let current = 0;
     slides.forEach((slide, i) => slide.classList.toggle("active", i === 0));
 
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
 
     setInterval(() => {
       slides[current].classList.remove("active");
