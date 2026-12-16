@@ -4768,3 +4768,45 @@ html {
     min-width: 100% !important;
   }
 }
+
+/* MOBILE HEADER — RESTORE COMPACT 2GIS WIDGET */
+@media (max-width: 800px) {
+  .site-header .header-reviews-widget {
+    display: flex !important;
+    flex: 0 0 110px !important;
+    width: 110px !important;
+    height: 50px !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+  }
+
+  .site-header .header-reviews-widget iframe {
+    display: block !important;
+    width: 110px !important;
+    height: 50px !important;
+    border: 0 !important;
+  }
+
+  .site-header {
+    gap: 6px !important;
+  }
+}
+
+/* MOBILE REVIEWS — NO FLICKER */
+@media (max-width: 700px) {
+  .reviews-track {
+    transition: transform 0.85s ease-in-out !important;
+    opacity: 1 !important;
+  }
+
+  .reviews-track.is-fading {
+    opacity: 1 !important;
+  }
+
+  .reviews-track.is-entering .review-card {
+    animation: none !important;
+  }
+}

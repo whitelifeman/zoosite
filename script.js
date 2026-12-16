@@ -169,24 +169,30 @@ if (leadForm) {
       const distance = cardWidth + gap;
       const token = ++animationToken;
 
-      track.classList.remove('is-entering');
-      track.classList.add('is-fading');
-
-      setTimeout(() => {
-        if (token !== animationToken) return;
-
+      if (window.matchMedia('(max-width: 700px)').matches) {
+        track.classList.remove('is-fading', 'is-entering');
         track.style.transform =
           `translate3d(${-index * distance}px, 0, 0)`;
-
-        track.classList.remove('is-fading');
-        track.classList.add('is-entering');
+      } else {
+        track.classList.remove('is-entering');
+        track.classList.add('is-fading');
 
         setTimeout(() => {
-          if (token === animationToken) {
-            track.classList.remove('is-entering');
-          }
-        }, 850);
-      }, 400);
+          if (token !== animationToken) return;
+
+          track.style.transform =
+            `translate3d(${-index * distance}px, 0, 0)`;
+
+          track.classList.remove('is-fading');
+          track.classList.add('is-entering');
+
+          setTimeout(() => {
+            if (token === animationToken) {
+              track.classList.remove('is-entering');
+            }
+          }, 850);
+        }, 400);
+      }
 
       [...dotsBox.children].forEach((dot, i) => {
         dot.classList.toggle('active', i === index);
