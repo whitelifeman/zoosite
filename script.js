@@ -116,3 +116,134 @@ if (leadForm) {
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
 })();
+
+/* ===== VIKTORIA — REVIEWS SLIDER ===== */
+(() => {
+  const initReviews = () => {
+    const root = document.querySelector('.reviews-carousel');
+    if (!root || root.dataset.ready) return;
+
+    const track = root.querySelector('.reviews-track');
+    const cards = [...root.querySelectorAll('.review-card')];
+    const dotsBox = root.querySelector('.reviews-dots');
+    const prev = root.querySelector('.reviews-prev');
+    const next = root.querySelector('.reviews-next');
+
+    if (!track || !cards.length || !dotsBox || !prev || !next) return;
+
+    root.dataset.ready = 'true';
+
+    let index = 0;
+    let timer = null;
+    let visible = 2;
+
+    const getVisible = () =>
+      window.matchMedia('(max-width: 700px)').matches ? 1 : 2;
+
+    const getMax = () => Math.max(0, cards.length - visible);
+
+    const buildDots = () => {
+      dotsBox.innerHTML = '';
+      for (let i = 0; i <= getMax(); i++) {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'reviews-dot';
+        dot.setAttribute('aria-label', `Показать слайд ${i + 1}`);
+        dot.addEventListener('click', () => {
+          index = i;
+          update();
+          restart();
+        });
+        dotsBox.appendChild(dot);
+      }
+    };
+
+    let animationToken = 0;
+
+    const update = () => {
+      visible = getVisible();
+      index = Math.min(index, getMax());
+
+      const gap = parseFloat(getComputedStyle(track).gap) || 0;
+      const cardWidth = cards[0].getBoundingClientRect().width;
+      const distance = cardWidth + gap;
+      const token = ++animationToken;
+
+      track.classList.remove('is-entering');
+      track.classList.add('is-fading');
+
+      setTimeout(() => {
+        if (token !== animationToken) return;
+
+        track.style.transform =
+          `translate3d(${-index * distance}px, 0, 0)`;
+
+        track.classList.remove('is-fading');
+        track.classList.add('is-entering');
+
+        setTimeout(() => {
+          if (token === animationToken) {
+            track.classList.remove('is-entering');
+          }
+        }, 850);
+      }, 400);
+
+      [...dotsBox.children].forEach((dot, i) => {
+        dot.classList.toggle('active', i === index);
+        dot.setAttribute('aria-current', i === index ? 'true' : 'false');
+      });
+    };
+
+    const stop = () => {
+      if (timer) clearInterval(timer);
+      timer = null;
+    };
+
+    const restart = () => {
+      stop();
+      if (getMax() > 0) {
+        timer = setInterval(() => {
+          index = index >= getMax() ? 0 : index + 1;
+          update();
+        }, 5000);
+      }
+    };
+
+    prev.addEventListener('click', () => {
+      index = index <= 0 ? getMax() : index - 1;
+      update();
+      restart();
+    });
+
+    next.addEventListener('click', () => {
+      index = index >= getMax() ? 0 : index + 1;
+      update();
+      restart();
+    });
+
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        const nextVisible = getVisible();
+        if (nextVisible !== visible) {
+          visible = nextVisible;
+          index = 0;
+          buildDots();
+        }
+        update();
+        restart();
+      }, 120);
+    });
+
+    buildDots();
+    update();
+    restart();
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initReviews);
+  } else {
+    initReviews();
+  }
+})();
