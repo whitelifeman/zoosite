@@ -4683,3 +4683,88 @@ html {
   border: 0;
   background: transparent;
 }
+
+/* MOBILE HEADER FIX — desktop remains unchanged */
+@media (max-width: 800px) {
+  .site-header {
+    height: 72px !important;
+    min-height: 72px !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    position: relative;
+    z-index: 1000;
+  }
+
+  .site-header .header-reviews-widget {
+    display: none !important;
+  }
+
+  .site-header .brand-logo {
+    display: flex !important;
+    flex: 0 1 auto !important;
+    min-width: 0;
+  }
+
+  .site-header .menu-toggle {
+    display: flex !important;
+    flex: 0 0 44px !important;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1002;
+  }
+
+  .site-header .header-link {
+    display: none !important;
+  }
+
+  .site-header .main-nav {
+    display: none;
+  }
+
+  .site-header .main-nav.is-open {
+    display: flex !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1001;
+  }
+}
+
+/* MOBILE REVIEWS — STABLE FADE */
+@media (max-width: 700px) {
+  .reviews-track {
+    gap: 12px !important;
+    transition: transform 0.85s ease-in-out !important;
+    will-change: transform;
+  }
+
+  .reviews-track.is-fading {
+    opacity: 0;
+    transition: opacity 0.35s ease !important;
+  }
+
+  .reviews-track.is-entering .review-card {
+    animation: mobileReviewFade 0.55s ease both !important;
+  }
+
+  .reviews-track.is-entering .review-card:nth-child(2) {
+    animation-delay: 0s !important;
+  }
+
+  @keyframes mobileReviewFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .review-card {
+    flex: 0 0 100% !important;
+    min-width: 100% !important;
+  }
+}
