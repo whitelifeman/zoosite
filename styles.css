@@ -4810,3 +4810,34 @@ html {
     animation: none !important;
   }
 }
+
+/* MOBILE — COMPACT 2GIS HEADER */
+@media (max-width: 800px) {
+  .site-header {
+    gap: 5px !important;
+  }
+
+  .site-header .header-reviews-widget {
+    flex: 0 0 90px !important;
+    width: 90px !important;
+    height: 48px !important;
+    overflow: hidden !important;
+  }
+
+  .site-header .header-reviews-widget iframe {
+    width: 110px !important;
+    height: 50px !important;
+    transform: scale(0.82);
+    transform-origin: center center;
+  }
+
+  .site-header .brand-logo {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  .site-header .menu-toggle {
+    flex: 0 0 40px !important;
+    width: 40px !important;
+  }
+}
