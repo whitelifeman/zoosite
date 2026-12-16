@@ -4841,3 +4841,10 @@ html {
     width: 40px !important;
   }
 }
+
+/* MOBILE — HIDE 2GIS FROM HEADER */
+@media (max-width: 800px) {
+  .site-header .header-reviews-widget {
+    display: none !important;
+  }
+}
