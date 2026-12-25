@@ -4848,3 +4848,20 @@ html {
     display: none !important;
   }
 }
+
+/* VIKTORIA — TEXT SYMBOLS IN REVIEWS */
+.text-symbol,
+.reviews-trust-point .trust-symbol {
+  color: #19aaa5 !important;
+  font-family: Arial, sans-serif !important;
+  font-variant-emoji: text;
+}
+
+.reviews-trust-point .trust-paw {
+  display: inline-flex;
+  color: #19aaa5;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 27px;
+}
+
